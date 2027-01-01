@@ -1,0 +1,9 @@
+name: ci cd pipline
+on: push
+jobs:
+  build:
+    name: well come github actions
+    runs-on: ubuntu-latest
+    steps:
+      - name: check connection
+        run: echo "well come successfull github actions"
