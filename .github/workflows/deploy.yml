@@ -7,3 +7,12 @@ jobs:
     steps:
       - name: check connection
         run: echo "well come successfull github actions"
+
+      - name: checkout code
+        uses: actions/checkout@v4
+      - name: connetct check ec2
+        uses: appleboy/ssh-actions@v1.2.0
+        with:
+          host: ${{secrets.EC2_HOST}}
+          username: ${{secrets.EC2_USERNAME}}
+          KEY: ${{secrets.EC2_SSH_KEY}}
