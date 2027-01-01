@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: check connection
-        run: echo "well come to successfull github actions"
+        run: echo "well come to our successfull github actions"
 
       - name: checkout code
         uses: actions/checkout@v4
